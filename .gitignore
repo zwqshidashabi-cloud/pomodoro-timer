@@ -1,0 +1,21 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Build
+build/
+dist/
+*.spec
+
+# Data (user local storage, not code)
+*.json
+
+# Env
+.env
+.venv
+venv/
+
+# IDE
+.vscode/
+.idea/
